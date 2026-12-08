@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../core/core.csproj" />
+  <Project Path="../forms/forms.csproj" />
+  <Project Path="RENDIMIENTO.csproj" />
+</Solution>
