@@ -35,14 +35,9 @@ namespace forms
         }
         private void SeleccionarMateria(string materia)
         {
-            //_materiaSeleccionada = nombreMateria;
+          //  _materiaSeleccionada = nombreMateria;
+            _idInscripcionSeleccionada = 0;
 
-            lblMateriaValor.Text = materia;
-            dgvAlumnos.Enabled = true;
-            dtpFechaObservacion.Enabled = true;
-            txtObservacion.Enabled = true;
-            btnGuardarObservacion.Enabled = true;
-            // Aquí puedes agregar la lógica para cargar los alumnos de la materia seleccionada en el DataGridView
         }
         private void btn_matematicas_Click(object sender, EventArgs e)
         {

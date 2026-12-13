@@ -6,5 +6,6 @@ namespace core.clases
 {
     internal class Asignatura
     {
+        //public string nombreMateria { get; set; }
     }
 }
