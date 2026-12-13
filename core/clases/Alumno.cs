@@ -4,7 +4,11 @@ using System.Text;
 
 namespace core.clases
 {
-    internal class Alumno
+    public class Alumno
     {
+        public string nombre { get; set; }
+        public string apellidoP { get; set; }    
+        public string apellidoM { get; set; }
+        public DateTime fechaNacimiento { get; set; }
     }
 }
