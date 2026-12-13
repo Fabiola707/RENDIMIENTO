@@ -29,27 +29,26 @@
         private void InitializeComponent()
         {
             panel2 = new Panel();
-            vScrollBar1 = new VScrollBar();
-            lbl_materia_seleccionada = new Label();
+            lblMateriaValor = new Label();
             label6 = new Label();
             label5 = new Label();
             label4 = new Label();
-            txb_observacion = new TextBox();
+            this.txtObservacion = new TextBox();
             label3 = new Label();
-            dtp_fecha_observacion = new DateTimePicker();
-            lbl_matricula_seleccionada = new Label();
+            dtpFechaObservacion = new DateTimePicker();
+            lblMatriculaValor = new Label();
             label2 = new Label();
-            lbl_alumno_seleccionado = new Label();
+            lblAlumnoValor = new Label();
             label1 = new Label();
             dgvAlumnos = new DataGridView();
-            btn_guardar_observacion = new Button();
+            btnGuardarObservacion = new Button();
             panel1 = new Panel();
-            btn_quimica = new Button();
-            btn_geografia = new Button();
-            btn_historia = new Button();
-            btn_espanol = new Button();
-            btn_matematicas = new Button();
-            btn_biologia = new Button();
+            btnQuimica = new Button();
+            btnGeografia = new Button();
+            btnHistoria = new Button();
+            btnEspanol = new Button();
+            btnMatematicas = new Button();
+            btnBiologia = new Button();
             panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dgvAlumnos).BeginInit();
             panel1.SuspendLayout();
@@ -57,17 +56,16 @@
             // 
             // panel2
             // 
-            panel2.Controls.Add(vScrollBar1);
-            panel2.Controls.Add(lbl_materia_seleccionada);
+            panel2.Controls.Add(lblMateriaValor);
             panel2.Controls.Add(label6);
             panel2.Controls.Add(label5);
             panel2.Controls.Add(label4);
-            panel2.Controls.Add(txb_observacion);
+            panel2.Controls.Add(this.txtObservacion);
             panel2.Controls.Add(label3);
-            panel2.Controls.Add(dtp_fecha_observacion);
-            panel2.Controls.Add(lbl_matricula_seleccionada);
+            panel2.Controls.Add(dtpFechaObservacion);
+            panel2.Controls.Add(lblMatriculaValor);
             panel2.Controls.Add(label2);
-            panel2.Controls.Add(lbl_alumno_seleccionado);
+            panel2.Controls.Add(lblAlumnoValor);
             panel2.Controls.Add(label1);
             panel2.Controls.Add(dgvAlumnos);
             panel2.Location = new Point(210, 10);
@@ -75,26 +73,20 @@
             panel2.Size = new Size(578, 353);
             panel2.TabIndex = 9;
             // 
-            // vScrollBar1
+            // lblMateriaValor
             // 
-            vScrollBar1.Location = new Point(552, 0);
-            vScrollBar1.Name = "vScrollBar1";
-            vScrollBar1.Size = new Size(15, 450);
-            vScrollBar1.TabIndex = 18;
-            // 
-            // lbl_materia_seleccionada
-            // 
-            lbl_materia_seleccionada.AutoSize = true;
-            lbl_materia_seleccionada.Location = new Point(398, 54);
-            lbl_materia_seleccionada.Name = "lbl_materia_seleccionada";
-            lbl_materia_seleccionada.Size = new Size(77, 15);
-            lbl_materia_seleccionada.TabIndex = 17;
-            lbl_materia_seleccionada.Text = "--------------";
+            lblMateriaValor.AutoSize = true;
+            lblMateriaValor.Location = new Point(414, 58);
+            lblMateriaValor.Name = "lblMateriaValor";
+            lblMateriaValor.Size = new Size(77, 15);
+            lblMateriaValor.TabIndex = 17;
+            lblMateriaValor.Text = "--------------";
+            lblMateriaValor.Click += lblMateriaValor_Click;
             // 
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(304, 54);
+            label6.Location = new Point(320, 58);
             label6.Name = "label6";
             label6.Size = new Size(50, 15);
             label6.TabIndex = 16;
@@ -112,67 +104,70 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(304, 211);
+            label4.Location = new Point(320, 217);
             label4.Name = "label4";
             label4.Size = new Size(115, 15);
             label4.TabIndex = 14;
             label4.Text = "Escribir observacion:";
             // 
-            // txb_observacion
+            // txtObservacion
             // 
-            txb_observacion.Location = new Point(304, 253);
-            txb_observacion.Multiline = true;
-            txb_observacion.Name = "txb_observacion";
-            txb_observacion.Size = new Size(234, 119);
-            txb_observacion.TabIndex = 13;
+            this.txtObservacion.Location = new Point(320, 238);
+            this.txtObservacion.Multiline = true;
+            this.txtObservacion.Name = "txtObservacion";
+            this.txtObservacion.Size = new Size(234, 103);
+            this.txtObservacion.TabIndex = 13;
+            this.txtObservacion.TextChanged += this.txtObservacion_TextChanged;
             // 
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(304, 140);
+            label3.Location = new Point(320, 156);
             label3.Name = "label3";
             label3.Size = new Size(124, 15);
             label3.TabIndex = 12;
             label3.Text = "Fecha de observacion:";
             // 
-            // dtp_fecha_observacion
+            // dtpFechaObservacion
             // 
-            dtp_fecha_observacion.Location = new Point(304, 174);
-            dtp_fecha_observacion.Name = "dtp_fecha_observacion";
-            dtp_fecha_observacion.Size = new Size(234, 23);
-            dtp_fecha_observacion.TabIndex = 11;
+            dtpFechaObservacion.Location = new Point(320, 174);
+            dtpFechaObservacion.Name = "dtpFechaObservacion";
+            dtpFechaObservacion.Size = new Size(234, 23);
+            dtpFechaObservacion.TabIndex = 11;
             // 
-            // lbl_matricula_seleccionada
+            // lblMatriculaValor
             // 
-            lbl_matricula_seleccionada.AutoSize = true;
-            lbl_matricula_seleccionada.Location = new Point(398, 107);
-            lbl_matricula_seleccionada.Name = "lbl_matricula_seleccionada";
-            lbl_matricula_seleccionada.Size = new Size(72, 15);
-            lbl_matricula_seleccionada.TabIndex = 10;
-            lbl_matricula_seleccionada.Text = "-------------";
+            lblMatriculaValor.AutoSize = true;
+            lblMatriculaValor.Location = new Point(414, 111);
+            lblMatriculaValor.Name = "lblMatriculaValor";
+            lblMatriculaValor.Size = new Size(72, 15);
+            lblMatriculaValor.TabIndex = 10;
+            lblMatriculaValor.Text = "-------------";
+            lblMatriculaValor.Click += lblMatriculaValor_Click;
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(304, 107);
+            label2.Location = new Point(320, 111);
             label2.Name = "label2";
             label2.Size = new Size(60, 15);
             label2.TabIndex = 9;
             label2.Text = "Matricula:";
             // 
-            // lbl_alumno_seleccionado
+            // lblAlumnoValor
             // 
-            lbl_alumno_seleccionado.AutoSize = true;
-            lbl_alumno_seleccionado.Location = new Point(398, 81);
-            lbl_alumno_seleccionado.Name = "lbl_alumno_seleccionado";
-            lbl_alumno_seleccionado.Size = new Size(77, 15);
-            lbl_alumno_seleccionado.TabIndex = 8;
-            lbl_alumno_seleccionado.Text = "--------------";
+            lblAlumnoValor.AutoSize = true;
+            lblAlumnoValor.Location = new Point(414, 85);
+            lblAlumnoValor.Name = "lblAlumnoValor";
+            lblAlumnoValor.Size = new Size(77, 15);
+            lblAlumnoValor.TabIndex = 8;
+            lblAlumnoValor.Text = "--------------";
+            lblAlumnoValor.Click += lblAlumnoValor_Click;
             // 
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(304, 81);
+            label1.Location = new Point(320, 85);
             label1.Name = "label1";
             label1.Size = new Size(56, 15);
             label1.TabIndex = 7;
@@ -183,112 +178,119 @@
             dgvAlumnos.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvAlumnos.Location = new Point(17, 54);
             dgvAlumnos.Name = "dgvAlumnos";
-            dgvAlumnos.Size = new Size(268, 382);
+            dgvAlumnos.Size = new Size(281, 287);
             dgvAlumnos.TabIndex = 0;
+            dgvAlumnos.CellContentClick += dgvAlumnos_CellContentClick;
             // 
-            // btn_guardar_observacion
+            // btnGuardarObservacion
             // 
-            btn_guardar_observacion.BackColor = SystemColors.ActiveCaption;
-            btn_guardar_observacion.FlatAppearance.BorderSize = 0;
-            btn_guardar_observacion.FlatStyle = FlatStyle.Flat;
-            btn_guardar_observacion.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_guardar_observacion.Location = new Point(595, 369);
-            btn_guardar_observacion.Name = "btn_guardar_observacion";
-            btn_guardar_observacion.Size = new Size(193, 65);
-            btn_guardar_observacion.TabIndex = 8;
-            btn_guardar_observacion.Text = "Guardar observacion";
-            btn_guardar_observacion.UseVisualStyleBackColor = false;
+            btnGuardarObservacion.BackColor = SystemColors.ActiveCaption;
+            btnGuardarObservacion.FlatAppearance.BorderSize = 0;
+            btnGuardarObservacion.FlatStyle = FlatStyle.Flat;
+            btnGuardarObservacion.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnGuardarObservacion.Location = new Point(595, 369);
+            btnGuardarObservacion.Name = "btnGuardarObservacion";
+            btnGuardarObservacion.Size = new Size(193, 65);
+            btnGuardarObservacion.TabIndex = 8;
+            btnGuardarObservacion.Text = "Guardar observacion";
+            btnGuardarObservacion.UseVisualStyleBackColor = false;
+            btnGuardarObservacion.Click += btnGuardarObservacion_Click;
             // 
             // panel1
             // 
-            panel1.Controls.Add(btn_quimica);
-            panel1.Controls.Add(btn_geografia);
-            panel1.Controls.Add(btn_historia);
-            panel1.Controls.Add(btn_espanol);
-            panel1.Controls.Add(btn_matematicas);
-            panel1.Controls.Add(btn_biologia);
+            panel1.Controls.Add(btnQuimica);
+            panel1.Controls.Add(btnGeografia);
+            panel1.Controls.Add(btnHistoria);
+            panel1.Controls.Add(btnEspanol);
+            panel1.Controls.Add(btnMatematicas);
+            panel1.Controls.Add(btnBiologia);
             panel1.Location = new Point(12, 7);
             panel1.Name = "panel1";
             panel1.Size = new Size(185, 436);
             panel1.TabIndex = 7;
             // 
-            // btn_quimica
+            // btnQuimica
             // 
-            btn_quimica.BackColor = SystemColors.ActiveCaption;
-            btn_quimica.FlatAppearance.BorderSize = 0;
-            btn_quimica.FlatStyle = FlatStyle.Flat;
-            btn_quimica.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_quimica.Location = new Point(-8, 362);
-            btn_quimica.Name = "btn_quimica";
-            btn_quimica.Size = new Size(193, 65);
-            btn_quimica.TabIndex = 4;
-            btn_quimica.Text = "Quimica";
-            btn_quimica.UseVisualStyleBackColor = false;
+            btnQuimica.BackColor = SystemColors.ActiveCaption;
+            btnQuimica.FlatAppearance.BorderSize = 0;
+            btnQuimica.FlatStyle = FlatStyle.Flat;
+            btnQuimica.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnQuimica.Location = new Point(-8, 362);
+            btnQuimica.Name = "btnQuimica";
+            btnQuimica.Size = new Size(193, 65);
+            btnQuimica.TabIndex = 4;
+            btnQuimica.Text = "Quimica";
+            btnQuimica.UseVisualStyleBackColor = false;
+            btnQuimica.Click += btn_quimica_Click;
             // 
-            // btn_geografia
+            // btnGeografia
             // 
-            btn_geografia.BackColor = SystemColors.ActiveCaption;
-            btn_geografia.FlatAppearance.BorderSize = 0;
-            btn_geografia.FlatStyle = FlatStyle.Flat;
-            btn_geografia.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_geografia.Location = new Point(-8, 291);
-            btn_geografia.Name = "btn_geografia";
-            btn_geografia.Size = new Size(193, 65);
-            btn_geografia.TabIndex = 4;
-            btn_geografia.Text = "Geografia";
-            btn_geografia.UseVisualStyleBackColor = false;
+            btnGeografia.BackColor = SystemColors.ActiveCaption;
+            btnGeografia.FlatAppearance.BorderSize = 0;
+            btnGeografia.FlatStyle = FlatStyle.Flat;
+            btnGeografia.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnGeografia.Location = new Point(-8, 291);
+            btnGeografia.Name = "btnGeografia";
+            btnGeografia.Size = new Size(193, 65);
+            btnGeografia.TabIndex = 4;
+            btnGeografia.Text = "Geografia";
+            btnGeografia.UseVisualStyleBackColor = false;
+            btnGeografia.Click += btnGeografia_Click;
             // 
-            // btn_historia
+            // btnHistoria
             // 
-            btn_historia.BackColor = SystemColors.ActiveCaption;
-            btn_historia.FlatAppearance.BorderSize = 0;
-            btn_historia.FlatStyle = FlatStyle.Flat;
-            btn_historia.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_historia.Location = new Point(-8, 220);
-            btn_historia.Name = "btn_historia";
-            btn_historia.Size = new Size(193, 65);
-            btn_historia.TabIndex = 4;
-            btn_historia.Text = "Historia";
-            btn_historia.UseVisualStyleBackColor = false;
+            btnHistoria.BackColor = SystemColors.ActiveCaption;
+            btnHistoria.FlatAppearance.BorderSize = 0;
+            btnHistoria.FlatStyle = FlatStyle.Flat;
+            btnHistoria.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnHistoria.Location = new Point(-8, 220);
+            btnHistoria.Name = "btnHistoria";
+            btnHistoria.Size = new Size(193, 65);
+            btnHistoria.TabIndex = 4;
+            btnHistoria.Text = "Historia";
+            btnHistoria.UseVisualStyleBackColor = false;
+            btnHistoria.Click += btnHistoria_Click;
             // 
-            // btn_espanol
+            // btnEspanol
             // 
-            btn_espanol.BackColor = SystemColors.ActiveCaption;
-            btn_espanol.FlatAppearance.BorderSize = 0;
-            btn_espanol.FlatStyle = FlatStyle.Flat;
-            btn_espanol.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_espanol.Location = new Point(-8, 78);
-            btn_espanol.Name = "btn_espanol";
-            btn_espanol.Size = new Size(193, 65);
-            btn_espanol.TabIndex = 3;
-            btn_espanol.Text = "Español";
-            btn_espanol.UseVisualStyleBackColor = false;
+            btnEspanol.BackColor = SystemColors.ActiveCaption;
+            btnEspanol.FlatAppearance.BorderSize = 0;
+            btnEspanol.FlatStyle = FlatStyle.Flat;
+            btnEspanol.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnEspanol.Location = new Point(-8, 78);
+            btnEspanol.Name = "btnEspanol";
+            btnEspanol.Size = new Size(193, 65);
+            btnEspanol.TabIndex = 3;
+            btnEspanol.Text = "Español";
+            btnEspanol.UseVisualStyleBackColor = false;
             // 
-            // btn_matematicas
+            // btnMatematicas
             // 
-            btn_matematicas.BackColor = SystemColors.ActiveCaption;
-            btn_matematicas.FlatAppearance.BorderSize = 0;
-            btn_matematicas.FlatStyle = FlatStyle.Flat;
-            btn_matematicas.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_matematicas.Location = new Point(-8, 7);
-            btn_matematicas.Name = "btn_matematicas";
-            btn_matematicas.Size = new Size(193, 65);
-            btn_matematicas.TabIndex = 3;
-            btn_matematicas.Text = "Matematicas";
-            btn_matematicas.UseVisualStyleBackColor = false;
+            btnMatematicas.BackColor = SystemColors.ActiveCaption;
+            btnMatematicas.FlatAppearance.BorderSize = 0;
+            btnMatematicas.FlatStyle = FlatStyle.Flat;
+            btnMatematicas.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnMatematicas.Location = new Point(-8, 7);
+            btnMatematicas.Name = "btnMatematicas";
+            btnMatematicas.Size = new Size(193, 65);
+            btnMatematicas.TabIndex = 3;
+            btnMatematicas.Text = "Matematicas";
+            btnMatematicas.UseVisualStyleBackColor = false;
+            btnMatematicas.Click += btn_matematicas_Click;
             // 
-            // btn_biologia
+            // btnBiologia
             // 
-            btn_biologia.BackColor = SystemColors.ActiveCaption;
-            btn_biologia.FlatAppearance.BorderSize = 0;
-            btn_biologia.FlatStyle = FlatStyle.Flat;
-            btn_biologia.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_biologia.Location = new Point(-8, 149);
-            btn_biologia.Name = "btn_biologia";
-            btn_biologia.Size = new Size(193, 65);
-            btn_biologia.TabIndex = 3;
-            btn_biologia.Text = "Biologia";
-            btn_biologia.UseVisualStyleBackColor = false;
+            btnBiologia.BackColor = SystemColors.ActiveCaption;
+            btnBiologia.FlatAppearance.BorderSize = 0;
+            btnBiologia.FlatStyle = FlatStyle.Flat;
+            btnBiologia.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnBiologia.Location = new Point(-8, 149);
+            btnBiologia.Name = "btnBiologia";
+            btnBiologia.Size = new Size(193, 65);
+            btnBiologia.TabIndex = 3;
+            btnBiologia.Text = "Biologia";
+            btnBiologia.UseVisualStyleBackColor = false;
+            btnBiologia.Click += btnBiologia_Click;
             // 
             // Form5
             // 
@@ -296,7 +298,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
             Controls.Add(panel2);
-            Controls.Add(btn_guardar_observacion);
+            Controls.Add(btnGuardarObservacion);
             Controls.Add(panel1);
             Name = "Form5";
             Text = "Form5";
@@ -311,25 +313,26 @@
 
         private Panel panel2;
         private VScrollBar vScrollBar1;
-        private Label lbl_materia_seleccionada;
+        private Label lblMateriaValor;
         private Label label6;
         private Label label5;
         private Label label4;
+        private TextBox txtObservacion;
         private TextBox txb_observacion;
         private Label label3;
-        private DateTimePicker dtp_fecha_observacion;
-        private Label lbl_matricula_seleccionada;
+        private DateTimePicker dtpFechaObservacion;
+        private Label lblMatriculaValor;
         private Label label2;
-        private Label lbl_alumno_seleccionado;
+        private Label lblAlumnoValor;
         private Label label1;
         private DataGridView dgvAlumnos;
-        private Button btn_guardar_observacion;
+        private Button btnGuardarObservacion;
         private Panel panel1;
-        private Button btn_quimica;
-        private Button btn_geografia;
-        private Button btn_historia;
-        private Button btn_espanol;
-        private Button btn_matematicas;
-        private Button btn_biologia;
+        private Button btnQuimica;
+        private Button btnGeografia;
+        private Button btnHistoria;
+        private Button btnEspanol;
+        private Button btnMatematicas;
+        private Button btnBiologia;
     }
 }
