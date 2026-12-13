@@ -28,14 +28,27 @@ namespace core.Repositorios
                 WHERE asig.Nombre_asignatura = @NombreMateria
                 ORDER BY ce.Fecha_inicio DESC, Alumno;";
            // using var conn = _conexionBD.ObtenerConexion();
-            using var cmd = new MySqlCommand(sql, conn);
-            cmd.Parameters.AddWithValue("@NombreMateria", nombreMateria);
+         //   using var cmd = new MySqlCommand(sql, conn);
+          //  cmd.Parameters.AddWithValue("@NombreMateria", nombreMateria);
 
-            using var adapter = new MySqlDataAdapter(cmd);
+           // using var adapter = new MySqlDataAdapter(cmd);
             var dt = new DataTable();
-            adapter.Fill(dt);
+          //  adapter.Fill(dt);
             return dt;
         }
-      
+        public void GuardarObservacion(int idInscripcion, int idAsignacion, DateTime fecha, string observacion)
+        {
+            string sql = @"
+                INSERT INTO OBSERVACION (Id_inscripcion, Id_asignacion, Fecha_observacion, Observacion)
+                VALUES (@IdInscripcion, @IdAsignacion, @FechaObservacion, @Observacion);";
+            // using var conn = _conexionBD.ObtenerConexion();
+            //  using var cmd = new MySqlCommand(sql, conn);
+            //  cmd.Parameters.AddWithValue("@IdInscripcion", idInscripcion);
+            //  cmd.Parameters.AddWithValue("@IdAsignacion", idAsignacion);
+            //  cmd.Parameters.AddWithValue("@FechaObservacion", fecha);
+            //  cmd.Parameters.AddWithValue("@Observacion", observacion);
+            //  conn.Open();
+            //  cmd.ExecuteNonQuery();
         }
-}
+        }
+    }
