@@ -6,5 +6,6 @@ namespace core.Repositorios
 {
     internal class AlumnoRepo
     {
+        //
     }
 }
