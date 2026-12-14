@@ -6,5 +6,6 @@ namespace core.clases
 {
     internal class Docente
     {
+        public int id_docente { get; set; }
     }
 }
