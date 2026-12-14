@@ -4,7 +4,8 @@ using System.Text;
 
 namespace core.Repositorios
 {
-    internal class CalificacionRepo
+    public class CalificacionRepo
     {
+        private readonly Data.ConexionBD _conexion;
     }
 }

@@ -3,9 +3,9 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace core.Data
+namespace RENDIMIENTO.Data
 {
-    public class ConexioBD
+    public class ConexionBD
     {
         
             private readonly string _cadenaConexion =

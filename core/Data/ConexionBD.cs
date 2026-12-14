@@ -3,12 +3,12 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace RENDIMIENTO.Data
+namespace core.Data
 {
-    public class ConexioBD
+    public class ConexionBD
     {
         
-            private readonly string _cadenaConexion =
+            public readonly string _cadenaConexion =
                 "Server=localhost;Port=3306;Database=rendimiento_escolar;Uid=root;Pwd=19503236;";
 
             public MySqlConnection ObtenerConexion()

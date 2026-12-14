@@ -7,7 +7,7 @@ using Org.BouncyCastle.Asn1;
 
 namespace core.Repositorios
 {
-    internal class AsistenciaRepo
+    public class AsistenciaRepo
     {
         private readonly MySqlConnection _conexionBD;
 
