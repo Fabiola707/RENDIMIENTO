@@ -4,7 +4,7 @@ using System.Text;
 
 namespace core.clases
 {
-    internal class Inscripcion
+    public class Inscripcion
     {
         public int id_inscripcion { get; set; }
         public int id_alumno { get; set; }

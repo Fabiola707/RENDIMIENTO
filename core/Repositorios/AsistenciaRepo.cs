@@ -6,7 +6,7 @@ using MySql.Data.MySqlClient;
 using Org.BouncyCastle.Asn1;
 using core.Data;
 
-namespace core.Repositorios
+namespace core.Repositorios///
 {
     public class AsistenciaRepo
     {

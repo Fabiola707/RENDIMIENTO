@@ -4,7 +4,7 @@ using System.Text;
 
 namespace core.clases
 {
-    internal class CicloEscolar
+    public class CicloEscolar
     {
         public int id_ciclo { get; set; }
         public string nombre_ciclo { get; set; } = string.Empty;
