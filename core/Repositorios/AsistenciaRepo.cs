@@ -4,23 +4,22 @@ using System.Data;
 using System.Text;
 using MySql.Data.MySqlClient;
 using Org.BouncyCastle.Asn1;
+using core.Data;
 
 namespace core.Repositorios
 {
     public class AsistenciaRepo
     {
-        private readonly MySqlConnection _conexionBD;
+        private readonly ConexionBD conexionBD = new ConexionBD();
 
-        public AsistenciaRepo(MySqlConnection conexionBD)
-        {
-            _conexionBD = conexionBD;
-        }
+      
+        
         public void RegistrarAsistencia(int id_inscripcion, int id_asignacion, DateTime fecha, string estado)
         {
             string sql = @"
                 INSERT INTO asistencia (id_inscripcion, id_asignacion, fecha, estado)
                 VALUES (@id_inscripcion, @id_asignacion, @fecha, @estado)";
-            using var conn = _conexionBD; //+".ObtenerConexion();
+            using var conn = conexionBD.ObtenerConexion();
             conn.Open();
             using var cmd = new MySqlCommand(sql, conn);
             cmd.Parameters.AddWithValue("@id_inscripcion", id_inscripcion);
@@ -31,11 +30,10 @@ namespace core.Repositorios
         }
         public DataTable ObtenerAsistenciasPorInscripcion(int id_inscripcion)
         {
-            string sql = @"
-                SELECT id_asistetencia, fecha, estadi from asistencia
+            string sql = @"SELECT id_asistetencia, fecha, estadi from asistencia
                 WHERE id_inscripcion = @id_inscripcion
-order by fecha desc;";
-           using var conn = _conexionBD; //+".ObtenerConexion();
+                order by fecha desc;";
+           using var conn = conexionBD.ObtenerConexion();
            using var cmd = new MySqlCommand(sql, conn);
             cmd.Parameters.AddWithValue("@id_inscripcion", id_inscripcion);
             using var adapter = new MySqlDataAdapter(cmd);
