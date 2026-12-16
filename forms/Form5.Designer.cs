@@ -42,17 +42,15 @@
             label1 = new Label();
             dgvAlumnos = new DataGridView();
             btnGuardarObservacion = new Button();
-            panel1 = new Panel();
-            btnQuimica = new Button();
-            btnGeografia = new Button();
-            btnHistoria = new Button();
-            btnEspanol = new Button();
-            btnMatematicas = new Button();
-            btnBiologia = new Button();
             btn_regresar1 = new Button();
+            btnBiologia = new Button();
+            btnMatematicas = new Button();
+            btnEspanol = new Button();
+            btnHistoria = new Button();
+            btnGeografia = new Button();
+            btnQuimica = new Button();
             panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dgvAlumnos).BeginInit();
-            panel1.SuspendLayout();
             SuspendLayout();
             // 
             // panel2
@@ -203,110 +201,6 @@
             btnGuardarObservacion.UseVisualStyleBackColor = false;
             btnGuardarObservacion.Click += btnGuardarObservacion_Click;
             // 
-            // panel1
-            // 
-            panel1.Controls.Add(btnQuimica);
-            panel1.Controls.Add(btnGeografia);
-            panel1.Controls.Add(btnHistoria);
-            panel1.Controls.Add(btnEspanol);
-            panel1.Controls.Add(btnMatematicas);
-            panel1.Controls.Add(btnBiologia);
-            panel1.Location = new Point(14, 9);
-            panel1.Margin = new Padding(3, 4, 3, 4);
-            panel1.Name = "panel1";
-            panel1.Size = new Size(211, 581);
-            panel1.TabIndex = 7;
-            // 
-            // btnQuimica
-            // 
-            btnQuimica.BackColor = SystemColors.ActiveCaption;
-            btnQuimica.FlatAppearance.BorderSize = 0;
-            btnQuimica.FlatStyle = FlatStyle.Flat;
-            btnQuimica.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnQuimica.Location = new Point(-9, 483);
-            btnQuimica.Margin = new Padding(3, 4, 3, 4);
-            btnQuimica.Name = "btnQuimica";
-            btnQuimica.Size = new Size(221, 87);
-            btnQuimica.TabIndex = 4;
-            btnQuimica.Text = "Quimica";
-            btnQuimica.UseVisualStyleBackColor = false;
-            btnQuimica.Click += btn_quimica_Click;
-            // 
-            // btnGeografia
-            // 
-            btnGeografia.BackColor = SystemColors.ActiveCaption;
-            btnGeografia.FlatAppearance.BorderSize = 0;
-            btnGeografia.FlatStyle = FlatStyle.Flat;
-            btnGeografia.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnGeografia.Location = new Point(-9, 388);
-            btnGeografia.Margin = new Padding(3, 4, 3, 4);
-            btnGeografia.Name = "btnGeografia";
-            btnGeografia.Size = new Size(221, 87);
-            btnGeografia.TabIndex = 4;
-            btnGeografia.Text = "Geografia";
-            btnGeografia.UseVisualStyleBackColor = false;
-            btnGeografia.Click += btnGeografia_Click;
-            // 
-            // btnHistoria
-            // 
-            btnHistoria.BackColor = SystemColors.ActiveCaption;
-            btnHistoria.FlatAppearance.BorderSize = 0;
-            btnHistoria.FlatStyle = FlatStyle.Flat;
-            btnHistoria.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnHistoria.Location = new Point(-9, 293);
-            btnHistoria.Margin = new Padding(3, 4, 3, 4);
-            btnHistoria.Name = "btnHistoria";
-            btnHistoria.Size = new Size(221, 87);
-            btnHistoria.TabIndex = 4;
-            btnHistoria.Text = "Historia";
-            btnHistoria.UseVisualStyleBackColor = false;
-            btnHistoria.Click += btnHistoria_Click;
-            // 
-            // btnEspanol
-            // 
-            btnEspanol.BackColor = SystemColors.ActiveCaption;
-            btnEspanol.FlatAppearance.BorderSize = 0;
-            btnEspanol.FlatStyle = FlatStyle.Flat;
-            btnEspanol.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnEspanol.Location = new Point(-9, 104);
-            btnEspanol.Margin = new Padding(3, 4, 3, 4);
-            btnEspanol.Name = "btnEspanol";
-            btnEspanol.Size = new Size(221, 87);
-            btnEspanol.TabIndex = 3;
-            btnEspanol.Text = "Español";
-            btnEspanol.UseVisualStyleBackColor = false;
-            btnEspanol.Click += btnEspanol_Click;
-            // 
-            // btnMatematicas
-            // 
-            btnMatematicas.BackColor = SystemColors.ActiveCaption;
-            btnMatematicas.FlatAppearance.BorderSize = 0;
-            btnMatematicas.FlatStyle = FlatStyle.Flat;
-            btnMatematicas.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnMatematicas.Location = new Point(-9, 9);
-            btnMatematicas.Margin = new Padding(3, 4, 3, 4);
-            btnMatematicas.Name = "btnMatematicas";
-            btnMatematicas.Size = new Size(221, 87);
-            btnMatematicas.TabIndex = 3;
-            btnMatematicas.Text = "Matematicas";
-            btnMatematicas.UseVisualStyleBackColor = false;
-            btnMatematicas.Click += btn_matematicas_Click;
-            // 
-            // btnBiologia
-            // 
-            btnBiologia.BackColor = SystemColors.ActiveCaption;
-            btnBiologia.FlatAppearance.BorderSize = 0;
-            btnBiologia.FlatStyle = FlatStyle.Flat;
-            btnBiologia.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnBiologia.Location = new Point(-9, 199);
-            btnBiologia.Margin = new Padding(3, 4, 3, 4);
-            btnBiologia.Name = "btnBiologia";
-            btnBiologia.Size = new Size(221, 87);
-            btnBiologia.TabIndex = 3;
-            btnBiologia.Text = "Biologia";
-            btnBiologia.UseVisualStyleBackColor = false;
-            btnBiologia.Click += btnBiologia_Click;
-            // 
             // btn_regresar1
             // 
             btn_regresar1.BackColor = SystemColors.ActiveCaption;
@@ -322,22 +216,116 @@
             btn_regresar1.UseVisualStyleBackColor = false;
             btn_regresar1.Click += btn_regresar1_Click;
             // 
+            // btnBiologia
+            // 
+            btnBiologia.BackColor = SystemColors.ActiveCaption;
+            btnBiologia.FlatAppearance.BorderSize = 0;
+            btnBiologia.FlatStyle = FlatStyle.Flat;
+            btnBiologia.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnBiologia.Location = new Point(13, 208);
+            btnBiologia.Margin = new Padding(3, 4, 3, 4);
+            btnBiologia.Name = "btnBiologia";
+            btnBiologia.Size = new Size(221, 87);
+            btnBiologia.TabIndex = 3;
+            btnBiologia.Text = "Biologia";
+            btnBiologia.UseVisualStyleBackColor = false;
+            btnBiologia.Click += btnBiologia_Click;
+            // 
+            // btnMatematicas
+            // 
+            btnMatematicas.BackColor = SystemColors.ActiveCaption;
+            btnMatematicas.FlatAppearance.BorderSize = 0;
+            btnMatematicas.FlatStyle = FlatStyle.Flat;
+            btnMatematicas.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnMatematicas.Location = new Point(12, 18);
+            btnMatematicas.Margin = new Padding(3, 4, 3, 4);
+            btnMatematicas.Name = "btnMatematicas";
+            btnMatematicas.Size = new Size(221, 87);
+            btnMatematicas.TabIndex = 3;
+            btnMatematicas.Text = "Matematicas";
+            btnMatematicas.UseVisualStyleBackColor = false;
+            btnMatematicas.Click += btn_matematicas_Click;
+            // 
+            // btnEspanol
+            // 
+            btnEspanol.BackColor = SystemColors.ActiveCaption;
+            btnEspanol.FlatAppearance.BorderSize = 0;
+            btnEspanol.FlatStyle = FlatStyle.Flat;
+            btnEspanol.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnEspanol.Location = new Point(13, 113);
+            btnEspanol.Margin = new Padding(3, 4, 3, 4);
+            btnEspanol.Name = "btnEspanol";
+            btnEspanol.Size = new Size(221, 87);
+            btnEspanol.TabIndex = 3;
+            btnEspanol.Text = "Español";
+            btnEspanol.UseVisualStyleBackColor = false;
+            btnEspanol.Click += btnEspanol_Click;
+            // 
+            // btnHistoria
+            // 
+            btnHistoria.BackColor = SystemColors.ActiveCaption;
+            btnHistoria.FlatAppearance.BorderSize = 0;
+            btnHistoria.FlatStyle = FlatStyle.Flat;
+            btnHistoria.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnHistoria.Location = new Point(13, 298);
+            btnHistoria.Margin = new Padding(3, 4, 3, 4);
+            btnHistoria.Name = "btnHistoria";
+            btnHistoria.Size = new Size(221, 87);
+            btnHistoria.TabIndex = 4;
+            btnHistoria.Text = "Historia";
+            btnHistoria.UseVisualStyleBackColor = false;
+            btnHistoria.Click += btnHistoria_Click;
+            // 
+            // btnGeografia
+            // 
+            btnGeografia.BackColor = SystemColors.ActiveCaption;
+            btnGeografia.FlatAppearance.BorderSize = 0;
+            btnGeografia.FlatStyle = FlatStyle.Flat;
+            btnGeografia.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnGeografia.Location = new Point(13, 397);
+            btnGeografia.Margin = new Padding(3, 4, 3, 4);
+            btnGeografia.Name = "btnGeografia";
+            btnGeografia.Size = new Size(221, 87);
+            btnGeografia.TabIndex = 4;
+            btnGeografia.Text = "Geografia";
+            btnGeografia.UseVisualStyleBackColor = false;
+            btnGeografia.Click += btnGeografia_Click;
+            // 
+            // btnQuimica
+            // 
+            btnQuimica.BackColor = SystemColors.ActiveCaption;
+            btnQuimica.FlatAppearance.BorderSize = 0;
+            btnQuimica.FlatStyle = FlatStyle.Flat;
+            btnQuimica.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnQuimica.Location = new Point(12, 492);
+            btnQuimica.Margin = new Padding(3, 4, 3, 4);
+            btnQuimica.Name = "btnQuimica";
+            btnQuimica.Size = new Size(221, 87);
+            btnQuimica.TabIndex = 4;
+            btnQuimica.Text = "Quimica";
+            btnQuimica.UseVisualStyleBackColor = false;
+            btnQuimica.Click += btn_quimica_Click;
+            // 
             // Form5
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(914, 600);
+            Controls.Add(btnQuimica);
+            Controls.Add(btnGeografia);
             Controls.Add(btn_regresar1);
             Controls.Add(panel2);
+            Controls.Add(btnHistoria);
             Controls.Add(btnGuardarObservacion);
-            Controls.Add(panel1);
+            Controls.Add(btnMatematicas);
+            Controls.Add(btnBiologia);
+            Controls.Add(btnEspanol);
             Margin = new Padding(3, 4, 3, 4);
             Name = "Form5";
             Text = "Form5";
             panel2.ResumeLayout(false);
             panel2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)dgvAlumnos).EndInit();
-            panel1.ResumeLayout(false);
             ResumeLayout(false);
         }
 
@@ -359,13 +347,12 @@
         private Label label1;
         private DataGridView dgvAlumnos;
         private Button btnGuardarObservacion;
-        private Panel panel1;
-        private Button btnQuimica;
-        private Button btnGeografia;
-        private Button btnHistoria;
-        private Button btnEspanol;
-        private Button btnMatematicas;
-        private Button btnBiologia;
         private Button btn_regresar1;
+        private Button btnBiologia;
+        private Button btnMatematicas;
+        private Button btnEspanol;
+        private Button btnHistoria;
+        private Button btnGeografia;
+        private Button btnQuimica;
     }
 }

@@ -148,7 +148,7 @@ namespace forms
 
         private void btn_rendimiento_Click(object sender, EventArgs e)
         {
-            Form3 formulario = new Form3();
+            Form4 formulario = new Form4();
             formulario.Show();
             this.Hide();
         }
@@ -165,7 +165,7 @@ namespace forms
 
         private void btn_calificar_Click(object sender, EventArgs e)
         {
-            Form4 formulario = new Form4();
+            Form3 formulario = new Form3();
             formulario.Show();
             this.Hide();
         }
