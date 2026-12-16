@@ -19,5 +19,25 @@ namespace forms
         {
 
         }
+
+        private void btn_inicio_sesion_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txt_username_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txt_contraseña_TextChanged(object sender, EventArgs e)
+        {
+            txt_contraseña.PasswordChar = '*';
+        }
     }
 }
