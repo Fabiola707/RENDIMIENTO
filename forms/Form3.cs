@@ -14,5 +14,12 @@ namespace forms
         {
             InitializeComponent();
         }
+
+        private void btn_regresar1_Click(object sender, EventArgs e)
+        {
+            Form1 formulario = new Form1();
+            formulario.Show();
+            this.Close();
+        }
     }
 }
