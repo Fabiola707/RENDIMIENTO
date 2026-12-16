@@ -1,180 +1,175 @@
-﻿namespace forms
+﻿
+namespace forms
 {
     partial class Form2
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
             {
                 components.Dispose();
             }
+
             base.Dispose(disposing);
         }
 
-        #region Windows Form Designer generated code
-
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             pnl_contenido = new Panel();
             panel1 = new Panel();
-            btn_materia6 = new Button();
-            btn_materia5 = new Button();
-            btn_materia4 = new Button();
-            btn_materia2 = new Button();
-            btn_materia1 = new Button();
-            btn_materia3 = new Button();
+
+            btn_quimica = new Button();
+            btn_geografia = new Button();
+            btn_historia = new Button();
+            btn_espanol = new Button();
+            btn_matematicas = new Button();
+            btn_biologia = new Button();
+
             btn_guardar_asistencia = new Button();
+            btn_regresar1 = new Button();
+
             panel1.SuspendLayout();
             SuspendLayout();
-            // 
-            // pnl_contenido
-            // 
-            pnl_contenido.Location = new Point(214, 7);
+
+            // PANEL DE CONTENIDO
+            pnl_contenido.Location = new Point(245, 9);
+            pnl_contenido.Margin = new Padding(3, 4, 3, 4);
             pnl_contenido.Name = "pnl_contenido";
-            pnl_contenido.Size = new Size(577, 348);
+            pnl_contenido.Size = new Size(659, 464);
             pnl_contenido.TabIndex = 3;
-            // 
-            // panel1
-            // 
-            panel1.Controls.Add(btn_materia6);
-            panel1.Controls.Add(btn_materia5);
-            panel1.Controls.Add(btn_materia4);
-            panel1.Controls.Add(btn_materia2);
-            panel1.Controls.Add(btn_materia1);
-            panel1.Controls.Add(btn_materia3);
-            panel1.Location = new Point(10, 7);
+
+            // PANEL DE MATERIAS
+            panel1.Controls.Add(btn_quimica);
+            panel1.Controls.Add(btn_geografia);
+            panel1.Controls.Add(btn_historia);
+            panel1.Controls.Add(btn_espanol);
+            panel1.Controls.Add(btn_matematicas);
+            panel1.Controls.Add(btn_biologia);
+
+            panel1.Location = new Point(11, 9);
+            panel1.Margin = new Padding(3, 4, 3, 4);
             panel1.Name = "panel1";
-            panel1.Size = new Size(185, 436);
+            panel1.Size = new Size(211, 581);
             panel1.TabIndex = 2;
-            // 
-            // btn_materia6
-            // 
-            btn_materia6.BackColor = SystemColors.ActiveCaption;
-            btn_materia6.FlatAppearance.BorderSize = 0;
-            btn_materia6.FlatStyle = FlatStyle.Flat;
-            btn_materia6.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_materia6.Location = new Point(-8, 362);
-            btn_materia6.Name = "btn_materia6";
-            btn_materia6.Size = new Size(193, 65);
-            btn_materia6.TabIndex = 4;
-            btn_materia6.Text = "Quimica";
-            btn_materia6.UseVisualStyleBackColor = false;
-            // 
-            // btn_materia5
-            // 
-            btn_materia5.BackColor = SystemColors.ActiveCaption;
-            btn_materia5.FlatAppearance.BorderSize = 0;
-            btn_materia5.FlatStyle = FlatStyle.Flat;
-            btn_materia5.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_materia5.Location = new Point(-8, 291);
-            btn_materia5.Name = "btn_materia5";
-            btn_materia5.Size = new Size(193, 65);
-            btn_materia5.TabIndex = 4;
-            btn_materia5.Text = "Geografia";
-            btn_materia5.UseVisualStyleBackColor = false;
-            // 
-            // btn_materia4
-            // 
-            btn_materia4.BackColor = SystemColors.ActiveCaption;
-            btn_materia4.FlatAppearance.BorderSize = 0;
-            btn_materia4.FlatStyle = FlatStyle.Flat;
-            btn_materia4.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_materia4.Location = new Point(-8, 220);
-            btn_materia4.Name = "btn_materia4";
-            btn_materia4.Size = new Size(193, 65);
-            btn_materia4.TabIndex = 4;
-            btn_materia4.Text = "Historia";
-            btn_materia4.UseVisualStyleBackColor = false;
-            // 
-            // btn_materia2
-            // 
-            btn_materia2.BackColor = SystemColors.ActiveCaption;
-            btn_materia2.FlatAppearance.BorderSize = 0;
-            btn_materia2.FlatStyle = FlatStyle.Flat;
-            btn_materia2.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_materia2.Location = new Point(-8, 78);
-            btn_materia2.Name = "btn_materia2";
-            btn_materia2.Size = new Size(193, 65);
-            btn_materia2.TabIndex = 3;
-            btn_materia2.Text = "Español";
-            btn_materia2.UseVisualStyleBackColor = false;
-            // 
-            // btn_materia1
-            // 
-            btn_materia1.BackColor = SystemColors.ActiveCaption;
-            btn_materia1.FlatAppearance.BorderSize = 0;
-            btn_materia1.FlatStyle = FlatStyle.Flat;
-            btn_materia1.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_materia1.Location = new Point(-8, 7);
-            btn_materia1.Name = "btn_materia1";
-            btn_materia1.Size = new Size(193, 65);
-            btn_materia1.TabIndex = 3;
-            btn_materia1.Text = "Matematicas";
-            btn_materia1.UseVisualStyleBackColor = false;
-            // 
-            // btn_materia3
-            // 
-            btn_materia3.BackColor = SystemColors.ActiveCaption;
-            btn_materia3.FlatAppearance.BorderSize = 0;
-            btn_materia3.FlatStyle = FlatStyle.Flat;
-            btn_materia3.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_materia3.Location = new Point(-8, 149);
-            btn_materia3.Name = "btn_materia3";
-            btn_materia3.Size = new Size(193, 65);
-            btn_materia3.TabIndex = 3;
-            btn_materia3.Text = "Biologia";
-            btn_materia3.UseVisualStyleBackColor = false;
-            // 
-            // btn_guardar_asistencia
-            // 
+
+            // MATEMATICAS
+            btn_matematicas.BackColor = SystemColors.ActiveCaption;
+            btn_matematicas.FlatStyle = FlatStyle.Flat;
+            btn_matematicas.Font = new Font("Perpetua", 12F);
+            btn_matematicas.Location = new Point(-9, 9);
+            btn_matematicas.Size = new Size(221, 87);
+            btn_matematicas.Name = "btn_matematicas";
+            btn_matematicas.Text = "Matematicas";
+            btn_matematicas.UseVisualStyleBackColor = false;
+            btn_matematicas.Click += btn_matematicas_Click;
+
+            // ESPAÑOL
+            btn_espanol.BackColor = SystemColors.ActiveCaption;
+            btn_espanol.FlatStyle = FlatStyle.Flat;
+            btn_espanol.Font = new Font("Perpetua", 12F);
+            btn_espanol.Location = new Point(-9, 104);
+            btn_espanol.Size = new Size(221, 87);
+            btn_espanol.Name = "btn_espanol";
+            btn_espanol.Text = "Español";
+            btn_espanol.UseVisualStyleBackColor = false;
+            btn_espanol.Click += btn_espanol_Click;
+
+            // BIOLOGIA
+            btn_biologia.BackColor = SystemColors.ActiveCaption;
+            btn_biologia.FlatStyle = FlatStyle.Flat;
+            btn_biologia.Font = new Font("Perpetua", 12F);
+            btn_biologia.Location = new Point(0, 199);
+            btn_biologia.Size = new Size(221, 87);
+            btn_biologia.Name = "btn_biologia";
+            btn_biologia.Text = "Biologia";
+            btn_biologia.UseVisualStyleBackColor = false;
+            btn_biologia.Click += btn_biologia_Click;
+
+            // HISTORIA
+            btn_historia.BackColor = SystemColors.ActiveCaption;
+            btn_historia.FlatStyle = FlatStyle.Flat;
+            btn_historia.Font = new Font("Perpetua", 12F);
+            btn_historia.Location = new Point(-9, 293);
+            btn_historia.Size = new Size(221, 87);
+            btn_historia.Name = "btn_historia";
+            btn_historia.Text = "Historia";
+            btn_historia.UseVisualStyleBackColor = false;
+            btn_historia.Click += btn_historia_Click;
+
+            // GEOGRAFIA
+            btn_geografia.BackColor = SystemColors.ActiveCaption;
+            btn_geografia.FlatStyle = FlatStyle.Flat;
+            btn_geografia.Font = new Font("Perpetua", 12F);
+            btn_geografia.Location = new Point(-9, 388);
+            btn_geografia.Size = new Size(221, 87);
+            btn_geografia.Name = "btn_geografia";
+            btn_geografia.Text = "Geografia";
+            btn_geografia.UseVisualStyleBackColor = false;
+            btn_geografia.Click += btn_geografia_Click;
+
+            // QUIMICA
+            btn_quimica.BackColor = SystemColors.ActiveCaption;
+            btn_quimica.FlatStyle = FlatStyle.Flat;
+            btn_quimica.Font = new Font("Perpetua", 12F);
+            btn_quimica.Location = new Point(-9, 483);
+            btn_quimica.Size = new Size(221, 87);
+            btn_quimica.Name = "btn_quimica";
+            btn_quimica.Text = "Quimica";
+            btn_quimica.UseVisualStyleBackColor = false;
+            btn_quimica.Click += btn_quimica_Click;
+
+            // GUARDAR
             btn_guardar_asistencia.BackColor = SystemColors.ActiveCaption;
-            btn_guardar_asistencia.FlatAppearance.BorderSize = 0;
             btn_guardar_asistencia.FlatStyle = FlatStyle.Flat;
-            btn_guardar_asistencia.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_guardar_asistencia.Location = new Point(598, 369);
+            btn_guardar_asistencia.Font = new Font("Perpetua", 12F);
+            btn_guardar_asistencia.Location = new Point(456, 492);
+            btn_guardar_asistencia.Size = new Size(221, 87);
             btn_guardar_asistencia.Name = "btn_guardar_asistencia";
-            btn_guardar_asistencia.Size = new Size(193, 65);
-            btn_guardar_asistencia.TabIndex = 6;
             btn_guardar_asistencia.Text = "Guardar asistencia";
             btn_guardar_asistencia.UseVisualStyleBackColor = false;
-            // 
-            // Form2
-            // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            btn_guardar_asistencia.Click += btn_guardar_asistencia_Click;
+
+            // REGRESAR
+            btn_regresar1.BackColor = SystemColors.ActiveCaption;
+            btn_regresar1.FlatStyle = FlatStyle.Flat;
+            btn_regresar1.Font = new Font("Perpetua", 12F);
+            btn_regresar1.Location = new Point(683, 492);
+            btn_regresar1.Size = new Size(221, 87);
+            btn_regresar1.Name = "btn_regresar1";
+            btn_regresar1.Text = "Regresar";
+            btn_regresar1.UseVisualStyleBackColor = false;
+            btn_regresar1.Click += btn_regresar1_Click;
+
+            // FORM2
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(914, 600);
+
+            Controls.Add(btn_regresar1);
             Controls.Add(btn_guardar_asistencia);
             Controls.Add(pnl_contenido);
             Controls.Add(panel1);
+
             Name = "Form2";
             Text = "Form2";
+
             panel1.ResumeLayout(false);
             ResumeLayout(false);
         }
 
-        #endregion
-
         private Panel pnl_contenido;
         private Panel panel1;
-        private Button btn_materia6;
-        private Button btn_materia5;
-        private Button btn_materia4;
-        private Button btn_materia2;
-        private Button btn_materia1;
-        private Button btn_materia3;
+
+        private Button btn_quimica;
+        private Button btn_geografia;
+        private Button btn_historia;
+        private Button btn_espanol;
+        private Button btn_matematicas;
+        private Button btn_biologia;
+
         private Button btn_guardar_asistencia;
+        private Button btn_regresar1;
     }
 }
