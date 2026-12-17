@@ -37,12 +37,11 @@ namespace forms
             cmbParcial.DropDownStyle = ComboBoxStyle.DropDownList;
 
             cmbParcial.Items.AddRange(new object[]
-            {
-                "Parcial 1",
-                "Parcial 2",
-                "Parcial 3"
-            });
-
+    {
+    "Parcial 1",
+    "Parcial 2",
+    "Parcial 3"
+    });
             cmbParcial.SelectedIndex = 0;
 
             dgvCalificaciones.Location = new Point(20, 65);
@@ -129,6 +128,7 @@ INNER JOIN alumno a
                             new MySqlDataAdapter(comando))
                         {
                             adaptador.Fill(tabla);
+                            MessageBox.Show("Filas encontradas: " + tabla.Rows.Count);
                         }
 
                         dgvCalificaciones.DataSource = tabla;
@@ -323,7 +323,6 @@ INNER JOIN alumno a
         {
             SeleccionarMateria(6);
         }
-
         private void SeleccionarMateria(int idAsignacion)
         {
             idAsignacionSeleccionada = idAsignacion;

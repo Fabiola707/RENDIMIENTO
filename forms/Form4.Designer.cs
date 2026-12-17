@@ -28,213 +28,224 @@
         /// </summary>
         private void InitializeComponent()
         {
-            panel2 = new Panel();
-            dgv_observaciones = new DataGridView();
-            vScrollBar1 = new VScrollBar();
-            dataGridView1 = new DataGridView();
-            panel1 = new Panel();
-            btn_materia6 = new Button();
-            btn_materia5 = new Button();
-            btn_materia4 = new Button();
-            btn_materia2 = new Button();
-            btn_materia1 = new Button();
-            btn_materia3 = new Button();
-            label3 = new Label();
-            label2 = new Label();
-            panel2.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dgv_observaciones).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
-            panel1.SuspendLayout();
+            btn_regresar1 = new Button();
+            label1 = new Label();
+            this.cmb_alumno = new ComboBox();
+            this.lbl_promedio = new Label();
+            lbl_estado = new Label();
+            fileSystemWatcher1 = new FileSystemWatcher();
+            mySqlDataAdapter1 = new MySql.Data.MySqlClient.MySqlDataAdapter();
+            lbl_prom = new Label();
+            lbl_estad = new Label();
+            lbl_parciales = new Label();
+            lbl_promed = new Label();
+            label4 = new Label();
+            label5 = new Label();
+            dgv_parciales = new DataGridView();
+            dgv_materias = new DataGridView();
+            ((System.ComponentModel.ISupportInitialize)fileSystemWatcher1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgv_parciales).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgv_materias).BeginInit();
             SuspendLayout();
             // 
-            // panel2
+            // btn_regresar1
             // 
-            panel2.Controls.Add(dgv_observaciones);
-            panel2.Controls.Add(vScrollBar1);
-            panel2.Location = new Point(253, 179);
-            panel2.Margin = new Padding(3, 4, 3, 4);
-            panel2.Name = "panel2";
-            panel2.Size = new Size(645, 385);
-            panel2.TabIndex = 12;
+            btn_regresar1.BackColor = SystemColors.ActiveCaption;
+            btn_regresar1.FlatAppearance.BorderSize = 0;
+            btn_regresar1.FlatStyle = FlatStyle.Flat;
+            btn_regresar1.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btn_regresar1.Location = new Point(632, 565);
+            btn_regresar1.Margin = new Padding(3, 4, 3, 4);
+            btn_regresar1.Name = "btn_regresar1";
+            btn_regresar1.Size = new Size(98, 39);
+            btn_regresar1.TabIndex = 13;
+            btn_regresar1.Text = "Regresar";
+            btn_regresar1.UseVisualStyleBackColor = false;
+            btn_regresar1.Click += btn_regresar1_Click;
             // 
-            // dgv_observaciones
+            // label1
             // 
-            dgv_observaciones.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgv_observaciones.Location = new Point(14, 391);
-            dgv_observaciones.Margin = new Padding(3, 4, 3, 4);
-            dgv_observaciones.Name = "dgv_observaciones";
-            dgv_observaciones.RowHeadersWidth = 51;
-            dgv_observaciones.Size = new Size(555, 193);
-            dgv_observaciones.TabIndex = 1;
+            label1.AutoSize = true;
+            label1.Location = new Point(99, 25);
+            label1.Name = "label1";
+            label1.Size = new Size(192, 20);
+            label1.TabIndex = 14;
+            label1.Text = "SEGUIMIENTO ACADEMICO";
             // 
-            // vScrollBar1
+            // cmb_alumno
             // 
-            vScrollBar1.Location = new Point(616, 0);
-            vScrollBar1.Name = "vScrollBar1";
-            vScrollBar1.Size = new Size(25, 597);
-            vScrollBar1.TabIndex = 0;
+            this.cmb_alumno.Cursor = Cursors.Hand;
+            this.cmb_alumno.FormattingEnabled = true;
+            this.cmb_alumno.Location = new Point(102, 67);
+            this.cmb_alumno.Name = "cmb_alumno";
+            this.cmb_alumno.Size = new Size(623, 28);
+            this.cmb_alumno.TabIndex = 15;
+            this.cmb_alumno.Text = "                                                         --Seleccionar alumno--";
             // 
-            // dataGridView1
+            // lbl_promedio
             // 
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(317, 19);
-            dataGridView1.Margin = new Padding(3, 4, 3, 4);
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.RowHeadersWidth = 51;
-            dataGridView1.Size = new Size(591, 120);
-            dataGridView1.TabIndex = 11;
+            this.lbl_promedio.AutoSize = true;
+            this.lbl_promedio.Font = new Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            this.lbl_promedio.Location = new Point(102, 158);
+            this.lbl_promedio.Name = "lbl_promedio";
+            this.lbl_promedio.Size = new Size(39, 38);
+            this.lbl_promedio.TabIndex = 16;
+            this.lbl_promedio.Text = "--";
             // 
-            // panel1
+            // lbl_estado
             // 
-            panel1.Controls.Add(btn_materia6);
-            panel1.Controls.Add(btn_materia5);
-            panel1.Controls.Add(btn_materia4);
-            panel1.Controls.Add(btn_materia2);
-            panel1.Controls.Add(btn_materia1);
-            panel1.Controls.Add(btn_materia3);
-            panel1.Location = new Point(8, 9);
-            panel1.Margin = new Padding(3, 4, 3, 4);
-            panel1.Name = "panel1";
-            panel1.Size = new Size(211, 581);
-            panel1.TabIndex = 10;
+            lbl_estado.AutoSize = true;
+            lbl_estado.Font = new Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lbl_estado.Location = new Point(671, 158);
+            lbl_estado.Name = "lbl_estado";
+            lbl_estado.Size = new Size(39, 38);
+            lbl_estado.TabIndex = 17;
+            lbl_estado.Text = "--";
             // 
-            // btn_materia6
+            // fileSystemWatcher1
             // 
-            btn_materia6.BackColor = SystemColors.ActiveCaption;
-            btn_materia6.FlatAppearance.BorderSize = 0;
-            btn_materia6.FlatStyle = FlatStyle.Flat;
-            btn_materia6.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_materia6.Location = new Point(-9, 483);
-            btn_materia6.Margin = new Padding(3, 4, 3, 4);
-            btn_materia6.Name = "btn_materia6";
-            btn_materia6.Size = new Size(221, 87);
-            btn_materia6.TabIndex = 4;
-            btn_materia6.Text = "Quimica";
-            btn_materia6.UseVisualStyleBackColor = false;
+            fileSystemWatcher1.EnableRaisingEvents = true;
+            fileSystemWatcher1.SynchronizingObject = this;
             // 
-            // btn_materia5
+            // mySqlDataAdapter1
             // 
-            btn_materia5.BackColor = SystemColors.ActiveCaption;
-            btn_materia5.FlatAppearance.BorderSize = 0;
-            btn_materia5.FlatStyle = FlatStyle.Flat;
-            btn_materia5.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_materia5.Location = new Point(-9, 388);
-            btn_materia5.Margin = new Padding(3, 4, 3, 4);
-            btn_materia5.Name = "btn_materia5";
-            btn_materia5.Size = new Size(221, 87);
-            btn_materia5.TabIndex = 4;
-            btn_materia5.Text = "Geografia";
-            btn_materia5.UseVisualStyleBackColor = false;
+            mySqlDataAdapter1.DeleteCommand = null;
+            mySqlDataAdapter1.InsertCommand = null;
+            mySqlDataAdapter1.SelectCommand = null;
+            mySqlDataAdapter1.UpdateCommand = null;
             // 
-            // btn_materia4
+            // lbl_prom
             // 
-            btn_materia4.BackColor = SystemColors.ActiveCaption;
-            btn_materia4.FlatAppearance.BorderSize = 0;
-            btn_materia4.FlatStyle = FlatStyle.Flat;
-            btn_materia4.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_materia4.Location = new Point(-9, 293);
-            btn_materia4.Margin = new Padding(3, 4, 3, 4);
-            btn_materia4.Name = "btn_materia4";
-            btn_materia4.Size = new Size(221, 87);
-            btn_materia4.TabIndex = 4;
-            btn_materia4.Text = "Historia";
-            btn_materia4.UseVisualStyleBackColor = false;
+            lbl_prom.AutoSize = true;
+            lbl_prom.Location = new Point(102, 120);
+            lbl_prom.Name = "lbl_prom";
+            lbl_prom.Size = new Size(74, 20);
+            lbl_prom.TabIndex = 18;
+            lbl_prom.Text = "Promedio";
             // 
-            // btn_materia2
+            // lbl_estad
             // 
-            btn_materia2.BackColor = SystemColors.ActiveCaption;
-            btn_materia2.FlatAppearance.BorderSize = 0;
-            btn_materia2.FlatStyle = FlatStyle.Flat;
-            btn_materia2.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_materia2.Location = new Point(-9, 104);
-            btn_materia2.Margin = new Padding(3, 4, 3, 4);
-            btn_materia2.Name = "btn_materia2";
-            btn_materia2.Size = new Size(221, 87);
-            btn_materia2.TabIndex = 3;
-            btn_materia2.Text = "Español";
-            btn_materia2.UseVisualStyleBackColor = false;
+            lbl_estad.AutoSize = true;
+            lbl_estad.Location = new Point(671, 120);
+            lbl_estad.Name = "lbl_estad";
+            lbl_estad.Size = new Size(54, 20);
+            lbl_estad.TabIndex = 19;
+            lbl_estad.Text = "Estado";
             // 
-            // btn_materia1
+            // lbl_parciales
             // 
-            btn_materia1.BackColor = SystemColors.ActiveCaption;
-            btn_materia1.FlatAppearance.BorderSize = 0;
-            btn_materia1.FlatStyle = FlatStyle.Flat;
-            btn_materia1.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_materia1.Location = new Point(-9, 9);
-            btn_materia1.Margin = new Padding(3, 4, 3, 4);
-            btn_materia1.Name = "btn_materia1";
-            btn_materia1.Size = new Size(221, 87);
-            btn_materia1.TabIndex = 3;
-            btn_materia1.Text = "Matematicas";
-            btn_materia1.UseVisualStyleBackColor = false;
+            lbl_parciales.AutoSize = true;
+            lbl_parciales.Location = new Point(102, 215);
+            lbl_parciales.Name = "lbl_parciales";
+            lbl_parciales.Size = new Size(52, 20);
+            lbl_parciales.TabIndex = 20;
+            lbl_parciales.Text = "Parcial";
             // 
-            // btn_materia3
+            // lbl_promed
             // 
-            btn_materia3.BackColor = SystemColors.ActiveCaption;
-            btn_materia3.FlatAppearance.BorderSize = 0;
-            btn_materia3.FlatStyle = FlatStyle.Flat;
-            btn_materia3.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_materia3.Location = new Point(-9, 199);
-            btn_materia3.Margin = new Padding(3, 4, 3, 4);
-            btn_materia3.Name = "btn_materia3";
-            btn_materia3.Size = new Size(221, 87);
-            btn_materia3.TabIndex = 3;
-            btn_materia3.Text = "Biologia";
-            btn_materia3.UseVisualStyleBackColor = false;
+            lbl_promed.AutoSize = true;
+            lbl_promed.Location = new Point(614, 215);
+            lbl_promed.Name = "lbl_promed";
+            lbl_promed.Size = new Size(74, 20);
+            lbl_promed.TabIndex = 21;
+            lbl_promed.Text = "Promedio";
             // 
-            // label3
+            // label4
             // 
-            label3.AutoSize = true;
-            label3.Location = new Point(237, 571);
-            label3.Name = "label3";
-            label3.Size = new Size(60, 20);
-            label3.TabIndex = 9;
-            label3.Text = "Materia";
+            label4.AutoSize = true;
+            label4.Location = new Point(614, 376);
+            label4.Name = "label4";
+            label4.Size = new Size(86, 20);
+            label4.TabIndex = 23;
+            label4.Text = "Calificación";
             // 
-            // label2
+            // label5
             // 
-            label2.AutoSize = true;
-            label2.Location = new Point(237, 19);
-            label2.Name = "label2";
-            label2.Size = new Size(61, 20);
-            label2.TabIndex = 8;
-            label2.Text = "Alumno";
+            label5.AutoSize = true;
+            label5.Location = new Point(102, 376);
+            label5.Name = "label5";
+            label5.Size = new Size(60, 20);
+            label5.TabIndex = 22;
+            label5.Text = "Materia";
+            // 
+            // dgv_parciales
+            // 
+            dgv_parciales.AllowUserToAddRows = false;
+            dgv_parciales.AllowUserToDeleteRows = false;
+            dgv_parciales.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgv_parciales.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgv_parciales.Location = new Point(99, 251);
+            dgv_parciales.Name = "dgv_parciales";
+            dgv_parciales.ReadOnly = true;
+            dgv_parciales.RowHeadersVisible = false;
+            dgv_parciales.RowHeadersWidth = 51;
+            dgv_parciales.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgv_parciales.Size = new Size(626, 110);
+            dgv_parciales.TabIndex = 24;
+            // 
+            // dgv_materias
+            // 
+            dgv_materias.AllowUserToAddRows = false;
+            dgv_materias.AllowUserToDeleteRows = false;
+            dgv_materias.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgv_materias.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgv_materias.Location = new Point(99, 416);
+            dgv_materias.Name = "dgv_materias";
+            dgv_materias.ReadOnly = true;
+            dgv_materias.RowHeadersVisible = false;
+            dgv_materias.RowHeadersWidth = 51;
+            dgv_materias.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgv_materias.Size = new Size(631, 129);
+            dgv_materias.TabIndex = 25;
             // 
             // Form4
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1042, 617);
-            Controls.Add(panel2);
-            Controls.Add(dataGridView1);
-            Controls.Add(panel1);
-            Controls.Add(label3);
-            Controls.Add(label2);
+            Controls.Add(dgv_materias);
+            Controls.Add(dgv_parciales);
+            Controls.Add(label4);
+            Controls.Add(label5);
+            Controls.Add(lbl_promed);
+            Controls.Add(lbl_parciales);
+            Controls.Add(lbl_estad);
+            Controls.Add(lbl_prom);
+            Controls.Add(lbl_estado);
+            Controls.Add(this.lbl_promedio);
+            Controls.Add(this.cmb_alumno);
+            Controls.Add(label1);
+            Controls.Add(btn_regresar1);
             Margin = new Padding(3, 4, 3, 4);
             Name = "Form4";
             Text = "Form4";
-            panel2.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)dgv_observaciones).EndInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
-            panel1.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)fileSystemWatcher1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgv_parciales).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgv_materias).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
-
-        private Panel panel2;
-        private DataGridView dgv_observaciones;
-        private VScrollBar vScrollBar1;
-        private DataGridView dataGridView1;
-        private Panel panel1;
-        private Button btn_materia6;
-        private Button btn_materia5;
-        private Button btn_materia4;
-        private Button btn_materia2;
-        private Button btn_materia1;
-        private Button btn_materia3;
+        private Button btn_regresar1;
+        private Label label1;
+        private ComboBox cmb_alumno;
+        private Label lbl_promedio;
+        private ComboBox cmbAlumno;
+        private Label lblPromedio;
+        private Label lbl_estado;
+        private FileSystemWatcher fileSystemWatcher1;
+        private Label lbl_prom;
+        private MySql.Data.MySqlClient.MySqlDataAdapter mySqlDataAdapter1;
+        private Label label4;
+        private Label label5;
         private Label label3;
         private Label label2;
+        private Label lbl_estad;
+        private Label lbl_parciales;
+        private Label lbl_promed;
+        private DataGridView dataGridView2;
+        private DataGridView dgv_parciales;
+        private DataGridView dgv_materias;
     }
 }
