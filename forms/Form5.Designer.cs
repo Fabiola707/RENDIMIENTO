@@ -67,16 +67,16 @@
             panel2.Controls.Add(lblAlumnoValor);
             panel2.Controls.Add(label1);
             panel2.Controls.Add(dgvAlumnos);
-            panel2.Location = new Point(240, 13);
+            panel2.Location = new Point(186, 13);
             panel2.Margin = new Padding(3, 4, 3, 4);
             panel2.Name = "panel2";
-            panel2.Size = new Size(661, 471);
+            panel2.Size = new Size(715, 471);
             panel2.TabIndex = 9;
             // 
             // lblMateriaValor
             // 
             lblMateriaValor.AutoSize = true;
-            lblMateriaValor.Location = new Point(473, 77);
+            lblMateriaValor.Location = new Point(517, 79);
             lblMateriaValor.Name = "lblMateriaValor";
             lblMateriaValor.Size = new Size(93, 20);
             lblMateriaValor.TabIndex = 17;
@@ -86,7 +86,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(366, 77);
+            label6.Location = new Point(410, 79);
             label6.Name = "label6";
             label6.Size = new Size(63, 20);
             label6.TabIndex = 16;
@@ -95,16 +95,17 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.Location = new Point(19, 37);
+            label5.Location = new Point(19, 20);
             label5.Name = "label5";
             label5.Size = new Size(260, 20);
             label5.TabIndex = 15;
             label5.Text = "Seleccionar alumno para observacion:";
+            label5.Click += label5_Click;
             // 
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(366, 289);
+            label4.Location = new Point(410, 291);
             label4.Name = "label4";
             label4.Size = new Size(144, 20);
             label4.TabIndex = 14;
@@ -112,7 +113,7 @@
             // 
             // txtObservacion
             // 
-            txtObservacion.Location = new Point(366, 317);
+            txtObservacion.Location = new Point(410, 319);
             txtObservacion.Margin = new Padding(3, 4, 3, 4);
             txtObservacion.Multiline = true;
             txtObservacion.Name = "txtObservacion";
@@ -123,7 +124,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(366, 208);
+            label3.Location = new Point(410, 210);
             label3.Name = "label3";
             label3.Size = new Size(155, 20);
             label3.TabIndex = 12;
@@ -131,7 +132,7 @@
             // 
             // dtpFechaObservacion
             // 
-            dtpFechaObservacion.Location = new Point(366, 232);
+            dtpFechaObservacion.Location = new Point(410, 234);
             dtpFechaObservacion.Margin = new Padding(3, 4, 3, 4);
             dtpFechaObservacion.Name = "dtpFechaObservacion";
             dtpFechaObservacion.Size = new Size(267, 27);
@@ -140,7 +141,7 @@
             // lblMatriculaValor
             // 
             lblMatriculaValor.AutoSize = true;
-            lblMatriculaValor.Location = new Point(473, 148);
+            lblMatriculaValor.Location = new Point(517, 150);
             lblMatriculaValor.Name = "lblMatriculaValor";
             lblMatriculaValor.Size = new Size(87, 20);
             lblMatriculaValor.TabIndex = 10;
@@ -150,7 +151,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(366, 148);
+            label2.Location = new Point(410, 150);
             label2.Name = "label2";
             label2.Size = new Size(74, 20);
             label2.TabIndex = 9;
@@ -159,7 +160,7 @@
             // lblAlumnoValor
             // 
             lblAlumnoValor.AutoSize = true;
-            lblAlumnoValor.Location = new Point(473, 113);
+            lblAlumnoValor.Location = new Point(517, 115);
             lblAlumnoValor.Name = "lblAlumnoValor";
             lblAlumnoValor.Size = new Size(93, 20);
             lblAlumnoValor.TabIndex = 8;
@@ -169,7 +170,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(366, 113);
+            label1.Location = new Point(410, 115);
             label1.Name = "label1";
             label1.Size = new Size(68, 20);
             label1.TabIndex = 7;
@@ -178,11 +179,11 @@
             // dgvAlumnos
             // 
             dgvAlumnos.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvAlumnos.Location = new Point(19, 72);
+            dgvAlumnos.Location = new Point(19, 55);
             dgvAlumnos.Margin = new Padding(3, 4, 3, 4);
             dgvAlumnos.Name = "dgvAlumnos";
             dgvAlumnos.RowHeadersWidth = 51;
-            dgvAlumnos.Size = new Size(321, 383);
+            dgvAlumnos.Size = new Size(385, 400);
             dgvAlumnos.TabIndex = 0;
             dgvAlumnos.CellContentClick += dgvAlumnos_CellContentClick;
             // 
@@ -192,10 +193,10 @@
             btnGuardarObservacion.FlatAppearance.BorderSize = 0;
             btnGuardarObservacion.FlatStyle = FlatStyle.Flat;
             btnGuardarObservacion.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnGuardarObservacion.Location = new Point(453, 500);
+            btnGuardarObservacion.Location = new Point(448, 519);
             btnGuardarObservacion.Margin = new Padding(3, 4, 3, 4);
             btnGuardarObservacion.Name = "btnGuardarObservacion";
-            btnGuardarObservacion.Size = new Size(221, 87);
+            btnGuardarObservacion.Size = new Size(221, 60);
             btnGuardarObservacion.TabIndex = 8;
             btnGuardarObservacion.Text = "Guardar observacion";
             btnGuardarObservacion.UseVisualStyleBackColor = false;
@@ -207,10 +208,10 @@
             btn_regresar1.FlatAppearance.BorderSize = 0;
             btn_regresar1.FlatStyle = FlatStyle.Flat;
             btn_regresar1.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_regresar1.Location = new Point(680, 500);
+            btn_regresar1.Location = new Point(675, 519);
             btn_regresar1.Margin = new Padding(3, 4, 3, 4);
             btn_regresar1.Name = "btn_regresar1";
-            btn_regresar1.Size = new Size(221, 87);
+            btn_regresar1.Size = new Size(221, 60);
             btn_regresar1.TabIndex = 10;
             btn_regresar1.Text = "Regresar";
             btn_regresar1.UseVisualStyleBackColor = false;
@@ -222,10 +223,10 @@
             btnBiologia.FlatAppearance.BorderSize = 0;
             btnBiologia.FlatStyle = FlatStyle.Flat;
             btnBiologia.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnBiologia.Location = new Point(13, 208);
+            btnBiologia.Location = new Point(12, 204);
             btnBiologia.Margin = new Padding(3, 4, 3, 4);
             btnBiologia.Name = "btnBiologia";
-            btnBiologia.Size = new Size(221, 87);
+            btnBiologia.Size = new Size(193, 60);
             btnBiologia.TabIndex = 3;
             btnBiologia.Text = "Biologia";
             btnBiologia.UseVisualStyleBackColor = false;
@@ -237,10 +238,10 @@
             btnMatematicas.FlatAppearance.BorderSize = 0;
             btnMatematicas.FlatStyle = FlatStyle.Flat;
             btnMatematicas.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnMatematicas.Location = new Point(12, 18);
+            btnMatematicas.Location = new Point(12, 68);
             btnMatematicas.Margin = new Padding(3, 4, 3, 4);
             btnMatematicas.Name = "btnMatematicas";
-            btnMatematicas.Size = new Size(221, 87);
+            btnMatematicas.Size = new Size(193, 60);
             btnMatematicas.TabIndex = 3;
             btnMatematicas.Text = "Matematicas";
             btnMatematicas.UseVisualStyleBackColor = false;
@@ -252,10 +253,10 @@
             btnEspanol.FlatAppearance.BorderSize = 0;
             btnEspanol.FlatStyle = FlatStyle.Flat;
             btnEspanol.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnEspanol.Location = new Point(13, 113);
+            btnEspanol.Location = new Point(12, 136);
             btnEspanol.Margin = new Padding(3, 4, 3, 4);
             btnEspanol.Name = "btnEspanol";
-            btnEspanol.Size = new Size(221, 87);
+            btnEspanol.Size = new Size(193, 60);
             btnEspanol.TabIndex = 3;
             btnEspanol.Text = "Español";
             btnEspanol.UseVisualStyleBackColor = false;
@@ -267,10 +268,10 @@
             btnHistoria.FlatAppearance.BorderSize = 0;
             btnHistoria.FlatStyle = FlatStyle.Flat;
             btnHistoria.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnHistoria.Location = new Point(13, 298);
+            btnHistoria.Location = new Point(12, 272);
             btnHistoria.Margin = new Padding(3, 4, 3, 4);
             btnHistoria.Name = "btnHistoria";
-            btnHistoria.Size = new Size(221, 87);
+            btnHistoria.Size = new Size(193, 60);
             btnHistoria.TabIndex = 4;
             btnHistoria.Text = "Historia";
             btnHistoria.UseVisualStyleBackColor = false;
@@ -282,10 +283,10 @@
             btnGeografia.FlatAppearance.BorderSize = 0;
             btnGeografia.FlatStyle = FlatStyle.Flat;
             btnGeografia.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnGeografia.Location = new Point(13, 397);
+            btnGeografia.Location = new Point(12, 340);
             btnGeografia.Margin = new Padding(3, 4, 3, 4);
             btnGeografia.Name = "btnGeografia";
-            btnGeografia.Size = new Size(221, 87);
+            btnGeografia.Size = new Size(193, 60);
             btnGeografia.TabIndex = 4;
             btnGeografia.Text = "Geografia";
             btnGeografia.UseVisualStyleBackColor = false;
@@ -297,10 +298,10 @@
             btnQuimica.FlatAppearance.BorderSize = 0;
             btnQuimica.FlatStyle = FlatStyle.Flat;
             btnQuimica.Font = new Font("Perpetua", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnQuimica.Location = new Point(12, 492);
+            btnQuimica.Location = new Point(12, 408);
             btnQuimica.Margin = new Padding(3, 4, 3, 4);
             btnQuimica.Name = "btnQuimica";
-            btnQuimica.Size = new Size(221, 87);
+            btnQuimica.Size = new Size(193, 60);
             btnQuimica.TabIndex = 4;
             btnQuimica.Text = "Quimica";
             btnQuimica.UseVisualStyleBackColor = false;
@@ -311,8 +312,6 @@
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(914, 600);
-            Controls.Add(btnQuimica);
-            Controls.Add(btnGeografia);
             Controls.Add(btn_regresar1);
             Controls.Add(panel2);
             Controls.Add(btnHistoria);
@@ -320,6 +319,8 @@
             Controls.Add(btnMatematicas);
             Controls.Add(btnBiologia);
             Controls.Add(btnEspanol);
+            Controls.Add(btnGeografia);
+            Controls.Add(btnQuimica);
             Margin = new Padding(3, 4, 3, 4);
             Name = "Form5";
             Text = "Form5";
