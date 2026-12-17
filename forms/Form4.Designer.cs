@@ -96,7 +96,7 @@
             // 
             lbl_estado.AutoSize = true;
             lbl_estado.Font = new Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lbl_estado.Location = new Point(674, 146);
+            lbl_estado.Location = new Point(405, 146);
             lbl_estado.Name = "lbl_estado";
             lbl_estado.Size = new Size(39, 38);
             lbl_estado.TabIndex = 17;
@@ -126,7 +126,7 @@
             // lbl_estad
             // 
             lbl_estad.AutoSize = true;
-            lbl_estad.Location = new Point(674, 108);
+            lbl_estad.Location = new Point(405, 108);
             lbl_estad.Name = "lbl_estad";
             lbl_estad.Size = new Size(54, 20);
             lbl_estad.TabIndex = 19;

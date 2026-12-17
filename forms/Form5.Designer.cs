@@ -76,7 +76,7 @@
             // lblMateriaValor
             // 
             lblMateriaValor.AutoSize = true;
-            lblMateriaValor.Location = new Point(517, 79);
+            lblMateriaValor.Location = new Point(531, 92);
             lblMateriaValor.Name = "lblMateriaValor";
             lblMateriaValor.Size = new Size(93, 20);
             lblMateriaValor.TabIndex = 17;
@@ -86,7 +86,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(410, 79);
+            label6.Location = new Point(424, 92);
             label6.Name = "label6";
             label6.Size = new Size(63, 20);
             label6.TabIndex = 16;
@@ -105,7 +105,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(410, 291);
+            label4.Location = new Point(423, 295);
             label4.Name = "label4";
             label4.Size = new Size(144, 20);
             label4.TabIndex = 14;
@@ -113,7 +113,7 @@
             // 
             // txtObservacion
             // 
-            txtObservacion.Location = new Point(410, 319);
+            txtObservacion.Location = new Point(423, 319);
             txtObservacion.Margin = new Padding(3, 4, 3, 4);
             txtObservacion.Multiline = true;
             txtObservacion.Name = "txtObservacion";
@@ -124,7 +124,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(410, 210);
+            label3.Location = new Point(423, 210);
             label3.Name = "label3";
             label3.Size = new Size(155, 20);
             label3.TabIndex = 12;
@@ -132,7 +132,7 @@
             // 
             // dtpFechaObservacion
             // 
-            dtpFechaObservacion.Location = new Point(410, 234);
+            dtpFechaObservacion.Location = new Point(423, 234);
             dtpFechaObservacion.Margin = new Padding(3, 4, 3, 4);
             dtpFechaObservacion.Name = "dtpFechaObservacion";
             dtpFechaObservacion.Size = new Size(267, 27);
@@ -141,7 +141,7 @@
             // lblMatriculaValor
             // 
             lblMatriculaValor.AutoSize = true;
-            lblMatriculaValor.Location = new Point(517, 150);
+            lblMatriculaValor.Location = new Point(531, 163);
             lblMatriculaValor.Name = "lblMatriculaValor";
             lblMatriculaValor.Size = new Size(87, 20);
             lblMatriculaValor.TabIndex = 10;
@@ -151,7 +151,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(410, 150);
+            label2.Location = new Point(424, 163);
             label2.Name = "label2";
             label2.Size = new Size(74, 20);
             label2.TabIndex = 9;
@@ -160,7 +160,7 @@
             // lblAlumnoValor
             // 
             lblAlumnoValor.AutoSize = true;
-            lblAlumnoValor.Location = new Point(517, 115);
+            lblAlumnoValor.Location = new Point(531, 128);
             lblAlumnoValor.Name = "lblAlumnoValor";
             lblAlumnoValor.Size = new Size(93, 20);
             lblAlumnoValor.TabIndex = 8;
@@ -170,7 +170,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(410, 115);
+            label1.Location = new Point(424, 128);
             label1.Name = "label1";
             label1.Size = new Size(68, 20);
             label1.TabIndex = 7;
